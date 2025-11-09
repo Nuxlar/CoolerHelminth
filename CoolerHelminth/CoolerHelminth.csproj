@@ -40,6 +40,12 @@
     <PackageReference Include="UnityEngine.Modules" Version="2021.3.33" GeneratePathProperty="true" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <HintPath>libs\Unity.Postprocessing.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
  <Target Name="BuildTSPackage" AfterTargets="Build">
     <MakeDir Directories="$(TSPackageDir);$(TSPackagePluginDir)" />
     <Copy SourceFiles="$(SolutionDir)manifest.json;$(SolutionDir)README.md;$(SolutionDir)CHANGELOG.md" DestinationFolder="$(TSPackageDir)" />
